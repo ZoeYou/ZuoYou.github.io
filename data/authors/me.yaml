@@ -5,20 +5,13 @@ name:
   display: You Zuo
   given: You
   family: Zuo
-role: Industrial PhD Student
+role: PhD Researcher in NLP & Information Retrieval
 bio: |
-  I am a PhD researcher affiliated with Inria Paris, Sorbonne Université, and Qatent
-  (A Questel Company). My research focuses on patent NLP, representation learning, information
-  retrieval, and scientific and innovation discovery through large-scale
-  scientific and technical corpora.
-  
-  I am particularly interested in the
-  potential and applications of self-supervised learning for long-form text,
-  especially scientific and technical documents.
-  
-  I am open to collaboration on
-  patent NLP, information retrieval, and scientific discovery, and happy to
-  connect with researchers and students.
+  I am a final-year PhD researcher in the ALMAnaCH team at Inria Paris and Sorbonne Université, working in collaboration with Qatent (a Questel company). I am supervised by Benoît Sagot, Éric de la Clergerie, and Kim Gerdes.
+
+  I study self-supervised representation learning for long scientific and technical documents. My research uses document structure to learn embeddings for retrieval, and examines how representation geometry shapes their behaviour. My recent work includes self-supervised patent representation learning, dense and sparse retrieval for patent prior-art search, and JEPA-based predictive learning for scientific document understanding.
+
+  I welcome research collaborations on document representation, information retrieval, and scientific NLP.
 affiliations:
   - name: Inria Paris
     url: https://www.inria.fr/
@@ -27,6 +20,9 @@ affiliations:
   - name: Qatent (A Questel Company)
     url: https://qatent.com/
 links:
+  - icon: brands/github
+    url: https://github.com/ZoeYou
+    label: GitHub
   - icon: hero/envelope
     url: mailto:you.zuo@inria.fr
     label: Email
@@ -46,13 +42,12 @@ education:
   - degree: PhD in Computer Science
     institution: Inria Paris (ALMAnaCH Team) and Sorbonne Université
     start: 2023-03-01
-    end: 2026-03-31
     summary: |
       Industrial PhD conducted with Inria and Qatent.
 
-      Research topic: patent representation learning for innovation generation and technical trend analysis.
+      Research topic: self-supervised representation learning for patent retrieval and scientific document understanding.
 
-      Supervisors: Benoit Sagot, Eric de La Clergerie, and Kim Gerdes.
+      Supervisors: Benoît Sagot, Éric de la Clergerie, and Kim Gerdes.
   - degree: Master 2 in Artificial Intelligence
     institution: Universite Paris-Saclay
     start: 2020-09-01

@@ -19,9 +19,9 @@ hugoblox:
     # Schema.org type for structured data
     type: person # person | organization | local_business
     # Short tagline displayed on your site
-    tagline: "Industrial PhD Researcher in NLP"
+    tagline: "Document Representation & Information Retrieval"
     # Site meta description for search engines and social sharing
-    description: "Personal academic website of You Zuo, featuring research in patent NLP, representation learning, and information retrieval at Inria, Sorbonne Université, and Qatent."
+    description: "You Zuo researches self-supervised document representations, scientific NLP, and patent retrieval at Inria Paris, Sorbonne Université, and Qatent."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)
