@@ -17,3 +17,6 @@ main:
 - name: Teaching
   url: '#teaching'
   weight: 60
+- name: CV
+  url: 'https://zoeyou.github.io/ZuoYou.github.io/uploads/resume_cv.pdf'
+  weight: 70

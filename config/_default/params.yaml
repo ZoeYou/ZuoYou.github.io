@@ -93,9 +93,9 @@ hugoblox:
     language_switcher: false
     # Call-to-action button
     cta:
-      enable: true
+      enable: false
       text: "Download CV"
-      url: "https://zoeyou.github.io/ZuoYou.github.io/uploads/resume_cv.pdf"
+      url: "uploads/resume_cv.pdf"
 
   # ────────────────────────────────────────────────────────────────────────────
   # FOOTER
