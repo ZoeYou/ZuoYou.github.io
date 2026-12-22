@@ -5,9 +5,9 @@ name:
   display: You Zuo
   given: You
   family: Zuo
-role: PhD Researcher in NLP & Information Retrieval
+role: AI Research Engineer · PhD Candidate
 bio: |
-  I am a final-year PhD researcher in the ALMAnaCH team at Inria Paris and Sorbonne Université, working in collaboration with Qatent (a Questel company). I am supervised by Benoît Sagot, Éric de la Clergerie, and Kim Gerdes.
+  I am an AI Research Engineer at Questel and a final-year PhD candidate in the ALMAnaCH team at Inria Paris and Sorbonne Université. My industrial PhD was conducted in collaboration with Qatent (now part of Questel), under the supervision of Benoît Sagot, Éric de la Clergerie, and Kim Gerdes.
 
   I study self-supervised representation learning for long scientific and technical documents. My research uses document structure to learn embeddings for retrieval, and examines how representation geometry shapes their behaviour. My recent work includes self-supervised patent representation learning, dense and sparse retrieval for patent prior-art search, and JEPA-based predictive learning for scientific document understanding.
 
@@ -17,8 +17,8 @@ affiliations:
     url: https://www.inria.fr/
   - name: Sorbonne Université
     url: https://www.sorbonne-universite.fr/
-  - name: Qatent (A Questel Company)
-    url: https://qatent.com/
+  - name: Questel
+    url: https://www.questel.com/
 links:
   - icon: brands/github
     url: https://github.com/ZoeYou
@@ -40,16 +40,16 @@ links:
     label: ACL Anthology
 education:
   - degree: PhD in Computer Science
-    institution: Inria Paris (ALMAnaCH Team) and Sorbonne Université
+    institution: Inria Paris (ALMAnaCH Team) and Sorbonne Université, Paris, France
     start: 2023-03-01
     summary: |
-      Industrial PhD conducted with Inria and Qatent.
+      Industrial PhD conducted with Inria and Qatent (now part of Questel).
 
-      Research topic: self-supervised representation learning for patent retrieval and scientific document understanding.
+      Thesis: Self-Supervised Patent Representations: Learning, Retrieval, and Semantic Exploration.
 
       Supervisors: Benoît Sagot, Éric de la Clergerie, and Kim Gerdes.
   - degree: Master 2 in Artificial Intelligence
-    institution: Universite Paris-Saclay
+    institution: Université Paris-Saclay, Orsay, France
     start: 2020-09-01
     end: 2021-09-30
     summary: |
@@ -57,7 +57,7 @@ education:
 
       Main courses: generative models, graphical models, natural language processing, multilingual NLP, and advanced optimisation.
   - degree: Engineering Diploma
-    institution: ENSIIE (Ecole Nationale Superieure d'Informatique pour l'Industrie et l'Entreprise)
+    institution: ENSIIE (Ecole Nationale Superieure d'Informatique pour l'Industrie et l'Entreprise), Évry-Courcouronnes, France
     start: 2018-09-01
     end: 2021-05-31
     summary: |
@@ -65,7 +65,7 @@ education:
 
       Majored in applied mathematics and computer science.
   - degree: Bachelor Degree in Information and Computing Science
-    institution: Xidian University
+    institution: Xidian University, Xi’an, China
     start: 2015-08-01
     end: 2018-07-31
     summary: |
@@ -73,26 +73,30 @@ education:
 
       Main courses: mathematical analysis, matrix theory, optimisation, functional analysis, probability theory, statistics, and related foundations.
 experience:
-  - role: Industrial PhD Researcher
-    org: Inria and Qatent (A Questel Company)
-    start: 2023-03-01
-    summary: |
-      Researching patent representation learning and patent-focused NLP methods.
-
-      Current topics include:
-      - self-supervised patent embeddings
-      - patent text generation evaluation
-      - retrieval and trend analysis over patent corpora
-      - multilingual and domain-specific language modeling
-  - role: R and D Engineer - NLP for Patent Analysis
-    org: Qatent
+  - role: AI Research Engineer
+    org: Questel (formerly Qatent)
     start: 2022-12-01
     summary: |
+      Research and development in document and image retrieval, including representation models and evaluation, as well as agentic AI.
+
       Trained and implemented language models to enhance patent generation and retrieval-augmented generation systems for patent prior-art search.
 
       Conducted Open Information Extraction on patent texts and contributed to internal knowledge graph construction.
 
       Designed and developed domain-specific multilingual taxonomies to optimize information organization and retrieval.
+  - role: PhD Student — Industrial doctoral contract
+    org: Inria and Qatent (now part of Questel)
+    start: 2023-03-01
+    # Month-level end date (October 2026), represented as month-end for the timeline.
+    end: 2026-10-31
+    summary: |
+      Researched patent representation learning and patent-focused NLP methods.
+
+      Research topics included:
+      - self-supervised patent embeddings
+      - patent text generation evaluation
+      - retrieval and trend analysis over patent corpora
+      - multilingual and domain-specific language modeling
   - role: Research Engineer - Large-Scale Multi-Label Patent Classification
     org: Inria Paris - ALMAnaCH
     start: 2021-10-01

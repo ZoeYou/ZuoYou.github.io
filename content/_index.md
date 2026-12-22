@@ -41,6 +41,7 @@ sections:
     content:
       title: News
       text: |-
+        - **December 2026:** [Sophia-Bench](https://huggingface.co/datasets/Questel-AI-lab/sophia-bench) accepted to **ECIR 2027 (Resource Papers Track)**.
         - **August 2026:** Released [SciJEPA](https://arxiv.org/abs/2608.28625), on asymmetric within-document predictive learning for scientific document representation.
         - **July 2026:** Presented [Patent Representation Learning via Self-supervision](https://arxiv.org/abs/2511.10657) at **ICTIR 2026** in Melbourne.
         - **June 2026:** Presented [Sparse Coverage](https://arxiv.org/abs/2608.16918) at **CORIA 2026** in Nantes.
@@ -53,11 +54,13 @@ sections:
     content:
       title: Publications
       text: |-
-        - **You Zuo**, Éric de la Clergerie, and Benoît Sagot. [Asymmetric Within-Document Predictive Learning for Scientific Document Representation](https://arxiv.org/abs/2608.28625). **ARTS @ TALN 2026**; arXiv version, 2026. <span class="pub-badge pub-badge-workshop">Workshop</span> <span class="pub-links">[Paper](https://arxiv.org/abs/2608.28625) [HAL](https://hal.science/hal-05707234)</span>
+        - Younes Djemmal, **You Zuo**, Kim Gerdes, and Kirian Guiller. [Sophia-Bench: A Multi-View, Multi-Jurisdiction Benchmark for Patent Retrieval](publication/sophia-bench/). **ECIR 2027 (Resource Papers Track, accepted)**. <span class="pub-badge pub-badge-conference">Conference</span> <span class="pub-links">[Dataset (Hugging Face)](https://huggingface.co/datasets/Questel-AI-lab/sophia-bench)</span>
 
         - **You Zuo**, Kim Gerdes, Éric de la Clergerie, and Benoît Sagot. [Patent Representation Learning via Self-supervision](https://arxiv.org/abs/2511.10657). **ICTIR 2026**. <span class="pub-badge pub-badge-conference">Conference</span> <span class="pub-links">[Paper](https://arxiv.org/abs/2511.10657) [DOI](https://doi.org/10.1145/3805713.3820439) [Code](https://github.com/ZoeYou/patentmapv0)</span>
 
         - **You Zuo**, Kim Gerdes, Éric de la Clergerie, and Benoît Sagot. [Sparse Coverage: Semantic Center Representations for Patent Prior-Art Retrieval](https://arxiv.org/abs/2608.16918). **CORIA 2026**. <span class="pub-badge pub-badge-conference">Conference</span> <span class="pub-links">[Paper](https://arxiv.org/abs/2608.16918) [HAL](https://hal.science/hal-05707237) [Code](https://github.com/ZoeYou/patent-sparse-coverage)</span>
+
+        - **You Zuo**, Éric de la Clergerie, and Benoît Sagot. [Asymmetric Within-Document Predictive Learning for Scientific Document Representation](https://arxiv.org/abs/2608.28625). **ARTS @ TALN 2026**; arXiv version, 2026. <span class="pub-badge pub-badge-workshop">Workshop</span> <span class="pub-links">[Paper](https://arxiv.org/abs/2608.28625) [HAL](https://hal.science/hal-05707234)</span>
 
         - Younes Djemmal, **You Zuo**, Kim Gerdes, and Kirian Guiller. [Citation-Driven Multi-View Training for Patent Embeddings: QaECTER and Sophia-Bench](https://www.lisn.upsaclay.fr/publications/citation-driven-multi-view-training-for-patent-embeddings-qaecter-and-sophia-bench/). *Preprint*, 2026. <span class="pub-badge pub-badge-preprint">Preprint</span> <span class="pub-links">[HAL](https://www.lisn.upsaclay.fr/publications/citation-driven-multi-view-training-for-patent-embeddings-qaecter-and-sophia-bench/) [PDF](publication/qaecter-sophia-bench/paper.pdf)</span>
 
@@ -75,6 +78,12 @@ sections:
     content:
       title: Research Experience
       text: |-
+        - **AI Research Engineer**, Questel, Paris, France, Dec. 2022–present<br>
+          Research and development in document and image retrieval, including representation models and evaluation, as well as agentic AI. Joined Qatent, which is now part of Questel.
+
+        - **PhD Student — Industrial doctoral contract**, Inria Paris / Sorbonne Université / Qatent, Paris, France, 2023–Oct. 2026<br>
+          Developed contrastive and predictive learning methods for scientific and technical documents, analysed embedding geometry and retrieval generalisation, and developed expert-informed evaluation of patent generation.
+
         - **Research Engineer**, Inria Paris, Oct. 2021-Nov. 2022<br>
           Worked on fine-grained patent classification in collaboration with [**INPI (French Intellectual Property Office)**](https://www.inpi.fr/), under the supervision of [Kim Gerdes](https://gerdes.fr/), [Benoît Sagot](https://pauillac.inria.fr/~sagot/), and Samir Ghamri Doudane.
 
@@ -87,17 +96,17 @@ sections:
     content:
       title: Education
       text: |-
-        - **PhD in Computer Science**, Inria Paris (ALMAnaCH Team) and Sorbonne Université, 2023-present<br>
-          Industrial PhD conducted in collaboration with Qatent (A Questel Company). Research topic: self-supervised representation learning for patent retrieval and scientific document understanding.<br>
+        - **PhD Candidate in Computer Science**, Inria Paris (ALMAnaCH Team) and Sorbonne Université, Paris, France, 2023–present<br>
+          Industrial PhD conducted in collaboration with Qatent (now part of Questel). Thesis: *Self-Supervised Patent Representations: Learning, Retrieval, and Semantic Exploration*.<br>
           Supervisors: [Benoît Sagot](https://pauillac.inria.fr/~sagot/), [Éric de la Clergerie](https://moca.inria.fr/people-en.html), and [Kim Gerdes](https://gerdes.fr/).
 
-        - **Master 2 in Artificial Intelligence**, Université Paris-Saclay, 2020-2021<br>
+        - **Master 2 in Artificial Intelligence**, Université Paris-Saclay, Orsay, France, 2020–2021<br>
           GPA: 16.7/20, ranked 1/17. Main coursework included generative models, graphical models, natural language processing, multilingual NLP, and advanced optimisation.
 
-        - **Engineering Diploma**, [ENSIIE - L'École Nationale Supérieure d'Informatique pour l'Industrie et l'Entreprise](https://www.ensiie.fr/), 2018-2021<br>
+        - **Engineering Diploma**, [ENSIIE - L'École Nationale Supérieure d'Informatique pour l'Industrie et l'Entreprise](https://www.ensiie.fr/), Évry-Courcouronnes, France, 2018–2021<br>
           Engineering curriculum in applied mathematics and computer science.
 
-        - **Bachelor in Information and Computing Science**, [Xidian University](https://en.wikipedia.org/wiki/Xidian_University), 2015-2018<br>
+        - **Bachelor in Information and Computing Science**, [Xidian University](https://en.wikipedia.org/wiki/Xidian_University), Xi’an, China, 2015–2018<br>
           GPA: 3.60/4.0. Main coursework included mathematical analysis, matrix theory, optimisation, functional analysis, probability theory, and statistics.
   - block: markdown
     id: teaching
@@ -118,6 +127,6 @@ sections:
     content:
       title: Academic Service
       text: |-
-        - **Reviewer:** EMNLP 2026.
+        - **Reviewer:** EMNLP 2026; INLG 2023.
         - **Student Volunteer:** SIGIR 2022.
 ---
